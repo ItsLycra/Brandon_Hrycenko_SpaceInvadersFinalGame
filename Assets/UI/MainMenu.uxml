@@ -4,5 +4,6 @@
         <ui:Label text="Defend From Invasion&#10;" name="OpeningMessage" style="font-size: 18px; color: rgb(255, 255, 255);"/>
         <ui:Button text="Start Game!" name="StartButton" style="width: 200px; height: 55px; font-size: 20px;"/>
         <ui:Label text="&#10;" name="ResultMessage" style="font-size: 20px; color: rgb(255, 255, 255);"/>
+        <ui:Label text="Final Score:" name="FinalScoreLabel" style="font-size: 20px; color: rgb(255, 255, 255);"/>
     </ui:VisualElement>
 </ui:UXML>
