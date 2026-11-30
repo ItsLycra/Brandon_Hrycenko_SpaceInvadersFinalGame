@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="MainControl" style="flex-grow: 1; width: 100%; height: 100%; justify-content: center; align-items: center; background-color: rgb(0, 0, 35);">
+        <ui:Label text="Space Invaders&#10;" name="GameTitle" style="width: auto; height: auto; -unity-text-align: lower-left; font-size: 48px; -unity-font-style: bold; color: rgb(255, 255, 255);"/>
+        <ui:Label text="Defend From Invasion&#10;" name="OpeningMessage" style="font-size: 18px; color: rgb(255, 255, 255);"/>
+        <ui:Button text="Start Game!" name="StartButton" style="width: 200px; height: 55px; font-size: 20px;"/>
+        <ui:Label text="&#10;" name="ResultMessage" style="font-size: 20px; color: rgb(255, 255, 255);"/>
+    </ui:VisualElement>
+</ui:UXML>
