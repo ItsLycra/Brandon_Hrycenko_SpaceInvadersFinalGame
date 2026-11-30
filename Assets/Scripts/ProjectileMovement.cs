@@ -20,6 +20,7 @@ public class ProjectileMovement : MonoBehaviour
         Debug.Log("Projectile touched:"+ other.name);
         if (other.CompareTag("Alien"))
         {
+            GameController.Instance.AddScore(100);
             Destroy(other.gameObject);
             Destroy(gameObject);
          

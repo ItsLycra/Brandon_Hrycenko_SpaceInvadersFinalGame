@@ -12,6 +12,7 @@ public class MainMenuController : MonoBehaviour
     }
     private void StartGame()
     {
+        GameController.Instance.StartNewGame();
         SceneManager.LoadScene("Level1");
     }
 
