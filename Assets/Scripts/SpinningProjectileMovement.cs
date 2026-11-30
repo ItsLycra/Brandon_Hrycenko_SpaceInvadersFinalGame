@@ -22,6 +22,7 @@ public class SpinningProjectileMovement : MonoBehaviour
        
         if (other.CompareTag("Alien"))
         {
+            GameController.Instance.AddScore(100);
             Destroy(other.gameObject);
             Destroy(gameObject);
          

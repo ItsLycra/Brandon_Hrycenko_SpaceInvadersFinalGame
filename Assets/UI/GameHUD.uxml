@@ -1,5 +1,6 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <ui:VisualElement style="flex-grow: 1;">
         <ui:Label text="Score:0" name="ScoreLabel" style="font-size: 24px; color: rgb(255, 255, 255); position: absolute; top: 20px; left: 20px;"/>
+        <ui:Label text="Lives: 3" name="LivesLabel" style="font-size: 24px; color: rgb(217, 20, 20); position: absolute; top: 55px; left: 20px;"/>
     </ui:VisualElement>
 </ui:UXML>

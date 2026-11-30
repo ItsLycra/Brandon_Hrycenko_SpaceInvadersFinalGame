@@ -18,6 +18,7 @@ public class PlayerHit : MonoBehaviour
     {
         if(!invulnerable)
         {
+            GameController.Instance.LoseLife();
             StartCoroutine(InvulerabilityPeriod());
         }
     }

@@ -1,16 +1,27 @@
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class GameUI : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+   private Label scoreLabel;
+   private Label livesLabel;
 
-    // Update is called once per frame
-    void Update()
+   void OnEnable()
+   {
+
+    UIDocument uiDocument = GetComponent<UIDocument>();
+    scoreLabel = uiDocument.rootVisualElement.Q<Label>("ScoreLabel");
+    livesLabel = uiDocument.rootVisualElement.Q<Label>("LivesLabel");
+
+   }
+   void Update()
+   {
+    if (GameController.Instance != null)
     {
-        
+        scoreLabel.text = "Score: " + GameController.Instance.Score;
+        livesLabel.text ="Lives: " + GameController.Instance.Lives; 
     }
+    
+   
+   }
 }

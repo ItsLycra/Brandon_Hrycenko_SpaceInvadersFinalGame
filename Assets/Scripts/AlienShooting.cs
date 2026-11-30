@@ -17,7 +17,17 @@ public class AlienShooting : MonoBehaviour
     {
         while (true)
         {
-            float waitTime = Random.Range(minimumFireInterval,maximumFireInterval);
+            float minInterval = minimumFireInterval;
+            float maxInterval = maximumFireInterval;
+
+            if (GameController.Instance != null &&
+                GameController.Instance.CurrentLevel == 2)
+            {
+                minInterval *= 0.5f;
+                maxInterval *= 0.5f;
+            }
+
+            float waitTime = Random.Range(minInterval, maxInterval);
 
             yield return new WaitForSeconds(waitTime);
 
